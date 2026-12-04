@@ -47,12 +47,12 @@
     --v-canvas-85: color-mix(in oklab, var(--v-canvas) 85%, transparent);
     --v-accent-10: color-mix(in oklab, var(--v-accent) 10%, transparent);
     /* сцены на тёмном фото (hero и «Бирка заказа»): фото тёмное при любой палитре, поэтому текст и кнопка там светлые.
-       Палитра А: кнопка на фото – льняная #ece4d2 с чернильным текстом */
+       Главный экран – палитра Б «Чернильная ночь»: кнопка на фото – льняная #d8c6a2 с тёмным текстом */
     --hero-dark: #14131a;
     --hero-ink: #f3efe6;
     --hero-soft: color-mix(in oklab, var(--hero-ink) 74%, transparent);
-    --hero-accent: #ece4d2;
-    --hero-accent-ink: #1c2130;
+    --hero-accent: #d8c6a2;
+    --hero-accent-ink: #1b1710;
     /* бумага бирки и штампы: бумага светлая при любой палитре */
     --paper: #f7f3ea;
     --paper-ink: #1c2130;
@@ -70,9 +70,9 @@
 
   /* ---- шапка: всегда плотная и непрозрачная, первый экран под ней не живёт - */
   .bar { position: fixed; inset: 0 0 auto 0; z-index: 30; display: flex; align-items: center; justify-content: space-between;
-    padding: var(--v-3) var(--v-gutter); gap: var(--v-4); color: var(--v-ink);
-    --v-accent: #24336e; --v-accent-ink: #f3efe6;
-    background: var(--v-canvas); box-shadow: 0 1px 0 var(--v-hair); }
+    padding: var(--v-3) var(--v-gutter); gap: var(--v-4); color: #efe9dc;
+    --v-accent: #d8c6a2; --v-accent-ink: #1b1710;
+    background: #171b28; box-shadow: 0 1px 0 rgb(239 233 220 / .14); }
   .bar__mark { font-family: var(--v-font-display); font-weight: 600; font-size: var(--v-t-lg); letter-spacing: -.01em; text-decoration: none;
     display: inline-flex; align-items: center; gap: .5em; min-height: 44px; white-space: nowrap; }
   .bar__mark i { width: .9em; height: .9em; display: inline-block; position: relative; }
@@ -357,7 +357,7 @@
   <main>
 
     <!-- 1 · УЗНАВАНИЕ: полузаконченный зайка, бирка заказа вторым планом -->
-    <section id="top" data-v-act="pin" data-v-span="2" data-v-drift="#ebe5d8" aria-label="Вязаные игрушки ручной работы: цена и срок сразу">
+    <section id="top" data-v-act="pin" data-v-span="2" data-v-drift="#171b28" aria-label="Вязаные игрушки ручной работы: цена и срок сразу">
       <div data-v-stage class="hero">
         <div class="v-layer hero__photo" data-v-parallax="-0.5">
           <picture>
